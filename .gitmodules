@@ -1,0 +1,3 @@
+[submodule "external/Bolero"]
+	path = external/Bolero
+	url = https://github.com/KaindraDjoemena/Bolero.git
